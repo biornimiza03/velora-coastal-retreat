@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+:root {
+  --color-forest: #172622;
+  --color-ivory: #f3ede0;
+  --color-champagne: #d1bc98;
+  --color-olive: #9dab9c;
+  --color-charcoal: #242424;
+
+  --background: var(--color-ivory);
+  --foreground: var(--color-charcoal);
+
+  --layout-max-width: 1600px;
+  --layout-padding: clamp(24px, 5vw, 96px);
+
+  --section-spacing: clamp(80px, 10vw, 160px);
+
+  --ease-premium: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 200ms;
+  --duration-normal: 400ms;
+  --duration-slow: 800ms;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-velora-forest: var(--color-forest);
+  --color-velora-ivory: var(--color-ivory);
+  --color-velora-champagne: var(--color-champagne);
+  --color-velora-olive: var(--color-olive);
+  --color-velora-charcoal: var(--color-charcoal);
+
+  --font-sans: var(--font-manrope);
+  --font-serif: var(--font-cormorant);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-manrope), sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-cormorant), Georgia, serif;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: var(--color-champagne);
+  color: var(--color-forest);
+}
+
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 5px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
