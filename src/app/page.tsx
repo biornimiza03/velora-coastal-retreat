@@ -1,8 +1,8 @@
-import { BrandMark } from "@/components/ui/brand-mark";
+import { BrandLockup } from "@/components/ui/brand-lockup";
 
 export default function Home() {
   return (
-    <main className="relative flex min-h-svh flex-col items-center justify-center overflow-hidden bg-velora-forest px-6 py-20 text-center text-velora-ivory">
+    <main className="relative flex min-h-svh flex-col items-center justify-center overflow-hidden bg-velora-forest px-6 py-24 text-center text-velora-ivory">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-5 border border-velora-champagne/20 md:inset-8"
@@ -13,15 +13,11 @@ export default function Home() {
           The Art of Escape
         </p>
 
-        <BrandMark className="mb-8 h-20 w-20 text-velora-champagne md:h-24 md:w-24" />
-
-        <h1 className="pl-[0.18em] font-serif text-[clamp(3rem,11vw,8rem)] font-medium leading-none tracking-[0.18em]">
-          VELORA
-        </h1>
-
-        <p className="mt-5 text-[10px] uppercase tracking-[0.4em] text-velora-champagne md:text-xs">
-          Coastal Retreat
-        </p>
+        <BrandLockup
+          variant="stacked"
+          tone="light"
+          heading
+        />
 
         <div className="my-10 h-px w-12 bg-velora-champagne/50 md:my-14" />
 
@@ -35,7 +31,7 @@ export default function Home() {
         </p>
       </div>
 
-      <footer className="absolute bottom-10 left-0 right-0 px-8 text-center md:bottom-12">
+      <footer className="mt-12 px-8 text-center md:mt-16">
         <p className="text-[9px] uppercase tracking-[0.2em] text-velora-champagne/80 md:text-[10px]">
           An independent concept by THURFORM
         </p>

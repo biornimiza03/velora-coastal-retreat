@@ -13,31 +13,20 @@ export function BrandMark({
       className={className}
       aria-hidden="true"
     >
-      <circle
-        cx="50"
-        cy="50"
-        r="43"
+      <g
         stroke="currentColor"
         strokeWidth="1.5"
-      />
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      >
+        <circle cx="50" cy="50" r="42" />
 
-      <path
-        d="M8 53 Q50 26 92 53"
-        stroke="currentColor"
-        strokeWidth="1.5"
-      />
+        <path d="M8.1 53 Q50 26 91.9 53" />
 
-      <path
-        d="M12 67 Q50 40 88 67"
-        stroke="currentColor"
-        strokeWidth="1.5"
-      />
+        <path d="M11.6 67 Q50 40 88.4 67" />
 
-      <path
-        d="M24 83 Q50 57 76 83"
-        stroke="currentColor"
-        strokeWidth="1.5"
-      />
+        <path d="M21.7 81 Q50 57 78.3 81" />
+      </g>
     </svg>
   );
 }
